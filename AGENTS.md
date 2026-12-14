@@ -1,12 +1,12 @@
-# Codex guidance for this web app
+# Yvander’s Nature Hills development instructions
 
 ## Context and scope
 
-- Use docs/PROJECT.md for the user's actual requirements. Examples are illustrations, not a chosen project.
+- Read [the project brief](docs/PROJECT.md) for the guest booking and staff administration requirements. Use the checked-in code and migrations to verify current behavior.
 - Use docs/PLAN.md for the current milestone and handoff.
 - Read docs/DESIGN.md for visible UI work, docs/ARCHITECTURE.md for technical boundaries, and docs/RELEASE.md for distribution.
 - Keep changes within the requested milestone. Resolve consequential unknowns; make routine implementation decisions using the project context.
-- Preserve existing code, design conventions, and working documentation when adapting this pack to an established repository.
+- Preserve the application’s existing flows and conventions. Keep availability, booking, payment review, and guest or staff access consistent with the documented rules.
 
 ## Design and implementation
 
